@@ -136,7 +136,3 @@ Desenvolver uma aplicação distribuída utilizando gRPC, aplicando conceitos de
 ## 👩‍💻 Autora
 
 **Isabella Monsalles Barbosa**
-
-Estudante de Desenvolvimento de Sistemas – ETEC Jorge Street.
-
-GitHub: https://github.com/IsaMon2
